@@ -5,6 +5,7 @@
 *.so
 *.dylib
 money-conversor
+conversor
 
 # Test binary
 *.test
